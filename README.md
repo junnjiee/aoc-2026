@@ -1,5 +1,9 @@
-# Advent of Code 2026
+# saving christmas again
 
-merry christmas!
+merry christmas! 🎄
 
-> solutions in C++
+solutions compiled with `clang++` on macOS on C++14
+
+```bash
+clang++ day_xx.cpp && ./a.out
+```
