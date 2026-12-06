@@ -10,6 +10,9 @@ int main() {
   std::fstream file("./inputs/day_01.txt");
   std::string line;
 
+  // part 1
+  //
+  // top k most frequent elements in array
   // create hashmap of ids-counts
   // find highest count
   // create bucket of vectors where index are the counts
@@ -53,6 +56,8 @@ int main() {
   std::cout << res << "\n";
 
   // part 2
+  //
+  // use the same bucket but iterate from the front to get k elements
   std::array<int, 3> vals2;
   int cnt2 = 0;
   for (std::vector<std::string> bucket : buckets) {
