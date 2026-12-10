@@ -8,7 +8,7 @@
 int main() {
   // read file input
   std::fstream file("./inputs/day_01.txt");
-  std::string line;
+  std::string line {};
 
   // part 1
   //
@@ -36,7 +36,7 @@ int main() {
   }
 
   std::array<int, 3> vals;
-  int cnt = 0;
+  int cnt {0};
   for (auto it = buckets.rbegin(); it != buckets.rend(); it++) {
     if (cnt > 2) {
       break;
@@ -59,7 +59,7 @@ int main() {
   //
   // use the same bucket but iterate from the front to get k elements
   std::array<int, 3> vals2;
-  int cnt2 = 0;
+  int cnt2 {0};
   for (std::vector<std::string> bucket : buckets) {
     if (cnt2 > 2) {
       break;
